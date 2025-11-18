@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Huiswerk van Tuncay Arslan</title>
+    </head>
+    <body>
+        <h1>Tandartsafspraak</h1>
+       <p>Vestibulum vehicula risus non lorem iaculis tempor. Donec eu ullamcorper velit. Donec eget tincidunt neque. Cras
+    pulvinar nec est id tincidunt. Nulla facilisi. Nullam scelerisque, lectus a ullamcorper tincidunt, ex lectus blandit
+    justo, sit amet imperdiet mauris mi ut metus. Praesent quis laoreet libero. In hac habitasse platea dictumst. In eget
+    fringilla urna. Quisque felis nisl, gravida eget tellus vitae, venenatis interdum felis. Morbi facilisis porta ex et
+    dignissim. Fusce luctus ante ac sodales ultrices. Phasellus porttitor, lorem vel vulputate laoreet, nunc nisi rhoncus
+    est, et faucibus libero ante vel leo. Vivamus accumsan auctor quam eget condimentum. Suspendisse nec sem ullamcorper leo
+    faucibus tempor.</p><br><br>
+    <img src="Tand2.jpg" width=300 alt="Tandarts" title="Gezondheid">
+    <img src="Tand1.jpg" width=300 alt="Tandarts" title="Gezondheid">
+    <img src="Tand3.jpg" width=300 alt="Tandarts" title="Gezondheid"><br><br>
+    <form id="contactform" action="https://formspree.io/f/xeovqqzw" method="post">
+        <fieldset>
+            <legend><b><h3>Persoonlijke gegevens</h3></b></legend><br>
+            <label for="naam">Naam:</label>
+            <input id="naam" type="text" name="naam"><br><br>
+            <input type="radio" name="geslacht" value="man" checked>Man
+            <input type="radio" name="geslacht" value="vrouw">Vrouw
+            <input type="radio" name="geslacht" value="anders">Anders <br><br>
+            <label for="adres">Adres:</label>
+            <input type="text" id="adres" name="adres"><br><br>
+            <label for="postcode">Postcode:</label>
+            <input type="text" id="postcode" name="postcode"><br><br>
+            <label for="woonplaats">Woonplaats:</label>
+            <input type="text" id="woonplaats" name="woonplaats"><br><br>
+            <label for="e-mailadres">Email:</label>
+            <input type="email" id="email adres" name="emailadres"><br><br>
+            <label for="telefoonnummer">Telefoonnummer:</label>
+            <input type="tel" id="telefoonnummer" name="telefoonnummer"><br><br>
+            <label for="Geboortedatum">Geboortedatum</label>
+            <input type="date" name="Geboortedatum" id="Geboortedatum" max="2080-12-31">
+        </fieldset>
+        <fieldset>
+            <legend><b><h3>Beschrijving van de klachten</h3></b></legend>
+            <label for="Bloedend tandvlees">Bloedend tandvlees</label>
+            <input type="checkbox" id="Bloedend tandvlees" name="Bloedend tandvlees" >
+            <label for="Tandstenen">Tandstenen</label>
+            <input type="checkbox" name="Tandstenen" id="Tandstenen">
+            <label for="Tand- en kiespijn">Tand- en kiespijn</label>
+            <input type="checkbox" name="Tand- en kiespijn" id="Tand- en kiespijn">
+            <label for="Gaatjes">Gaatjes</label>
+            <input type="checkbox" name="Gaatjes" id="Gaatjes"><br><br>
+            <label for="Indien mogelijk foto of foto's van uw tanden">Indien mogelijk foto of foto's van uw tanden</label>
+            <input type="file" name="Indien mogelijk foto of foto's van uw tanden" id="Indien mogelijk foto of foto's van uw tanden">
+        </fieldset><br><br>
+        <fieldset>
+            <legend><b><h3>Toelichting van de klachten</h3></b></legend>
+            <label for="Teksveld">Teksveld:</label><br>
+            <textarea id="bericht" name="bericht" rows="5" cols="33" placeholder="Typ hier je bericht..."></textarea><br><br>
+            <legend><b><h3>Afspraak maken</h3></b></legend>
+            <label for="Datumkiezer">Datumkiezer</label>
+            <input type="date" name="Datumkiezer" id="Datumkiezer" min="2025-11-17" max="2025-11-21">
+            <Label for="Tijd">Tijd</Label>
+            <input type="time" name="Tijd" id="Tijd" min="09:00" max="16:30"><br>
+        </fieldset>
+        <input type="submit" value="Verstuur">
+</form>
+</body>
+</html>
